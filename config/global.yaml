@@ -1,0 +1,5 @@
+global_params:
+  ros_parameters:
+    sim_mode: true # Set to false for real flight on Jetson
+    world_frame: "map"
+    drone_frame: "base_link"

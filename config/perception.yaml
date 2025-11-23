@@ -1,0 +1,6 @@
+detector_node:
+  ros_parameters:
+    model_path: "src/model/yolov8_0.engine"
+    confidence_threshold: 0.5
+    input_topic: "/camera/image_raw"
+    enable_visualization: true

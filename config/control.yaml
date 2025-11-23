@@ -1,0 +1,8 @@
+planner_node:
+  ros_parameters:
+    # Options: "ompl", "manual_astar"
+    planner_type: "ompl" 
+    # If using OMPL, specify algorithm: "RRTConnect", "RRT*", "PRM"
+    ompl_algorithm: "RRTConnect"
+    planning_timeout: 1.0
+    step_size: 0.1
